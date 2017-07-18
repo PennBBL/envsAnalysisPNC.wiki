@@ -32,7 +32,7 @@ Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
 1. FS_GLM_EnvsPncAnalysis.sh
 
-This is the script used to make the linear models. The first time the script runs it will submit two commands to the grid (one for each hemisphere) that register and concatenate the subject files into a 4D surface file freesurfer can read. If it needs to do this then you need to wait for those jobs to finish running on the grid before you can rerun the script to perform analyses.
+    This is the script used to make the linear models. The first time the script runs it will submit two commands to the grid (one for each hemisphere) that register and concatenate the subject files into a 4D surface file freesurfer can read. If it needs to do this then you need to wait for those jobs to finish running on the grid before you can rerun the script to perform analyses.
 If the concatenated files exist for the sample size you have, then the script will run the linear models, perform FDR correction for each contrast, write some cluster files, and write out ascii format files of the cluster files.
 * Input:
   * demographics: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/subjectLists/n1375_demos_20170717.csv
@@ -70,7 +70,9 @@ These files are converted to ASCII via the mir_convert command.
 ***
 
 2. FS_GLM_designMatrix.R
-* Called by the FS_GLM_EnvsPncAnalysis.sh script to create the design matrix and contrast files
+
+    Called by the FS_GLM_EnvsPncAnalysis.sh script to create the design matrix and contrast files.
+
 * Output:
   * subjlist.txt -- list of all bblid/datexscanid identifiers
   * contrast#.mat -- ASCII text file with the contrast matrix (test hypotheses)
@@ -80,7 +82,8 @@ These files are converted to ASCII via the mir_convert command.
 ***
 
 3. FS_screeenshots.sh
-* Screenshots for model results can be taken automatically using this script. Creates a pngs folder in directory of model output of png files.
+
+    Screenshots for model results can be taken automatically using this script. Creates a pngs folder in directory of model output of png files.
 * Call this script: <path to script> <directory of model output> lowerthresh,upperthresh contrast#
 * Output: 
   * $hemi.n$n.$meas.$model.$template.lateral_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
