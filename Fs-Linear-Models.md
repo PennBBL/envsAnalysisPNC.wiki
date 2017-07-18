@@ -11,20 +11,42 @@ General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
 1. FS_GLM_EnvsPncAnalysis.sh
-* This is the script used to make the linear model
-* Inputs
-demographics: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/subjectLists/n1375_demos_20170717.csv
-* About this script:
-This script is used to run linear models on a group of subjects that have been previously run through freesurfer.
- 
+This is the script used to make the linear models. The first time the script runs it will submit two commands to the grid (one for each hemisphere) that register and concatenate the subject files into a 4D surface file freesurfer can read. If it needs to do this then you need to wait for those jobs to finish running on the grid before you can rerun the script to perform analyses.
+If the concatenated files exist for the sample size you have, then the script will run the linear models, perform FDR correction for each contrast, write some cluster files, and write out ascii format files of the cluster files.
+* Input:
+  * demographics: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/subjectLists/n1375_demos_20170717.csv
+* Outputs:
+From the mri_glmfit command --> output directory:
+  * beta.mgh -- all parameter estimates (surface overlay)
+  * dof.dat  -- degrees of freedom (text)
+  * fwhm.dat -- average FWHM of residual (text)
+  * contrast# -- contrast subdirectory
+  * mask.mgh -- binary mask (surface overlay)
+  * mri_glmfit.log -- log file (text, send this with bug reports)
+  * rstd.mgh -- residual standard deviation (surface overlay)
+  * rvar.mgh -- residual variance (surface overlay)
+  * sar1.mgh -- residual spatial AR1  (surface overlay)
+  * surface -- the subject and hemisphere used for this analysis (text)
+  * Xg.dat -- design matrix  (text)
+  * X.mat -- design matrix (MATLAB format)
+  * yhat.mgh -- copy of design file 
+  * yhat.asc -- ASCII form of yhat.mgh
+
+From the mri_glmfit command --> contrast subdirectory of the output directory:
+  * C.dat -- original contrast matrix (text)
+  * cnr.mgh -- contrast-to-noise ratio (surface overlay)
+  * F.mgh -- F ratio of contrast  (surface overlay)
+  * gamma.mgh -- contrast effect size (surface overlay)
+  * gammavar.mgh --contrast variance (surface overlay)
+  * maxvox.dat -- voxel with the maximum statistic (text)
+  * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
+
+***
+
 2. FS_GLM_designMatrix.R
 * Called by the FS_GLM_EnvsPncAnalysis.sh script to create the design matrix and contrast files
 * Output:
-
-  subjlist.txt: list of all bblid/datexscanid identifiers
-
-  contrast#.mat: ASCII text file with the contrast matrix (test hypotheses)
-
-  design_colnames.txt: column names for contrast files (for clarification)
-  
-  X.mat: design matrix
+  * subjlist.txt -- list of all bblid/datexscanid identifiers
+  * contrast#.mat -- ASCII text file with the contrast matrix (test hypotheses)
+  * design_colnames.txt -- column names for contrast files (for clarification)
+  * X.mat -- design matrix
