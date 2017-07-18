@@ -2,7 +2,9 @@
 
 ## Overview of directory structure 
 WD: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis
+
 Subjects directory: /data/joy/BBL/studies/pnc/processedData/structural/freesurfer53
+
 General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
 ## Scripts breakdown
