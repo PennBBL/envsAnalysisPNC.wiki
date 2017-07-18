@@ -7,6 +7,13 @@ Subjects directory: /data/joy/BBL/studies/pnc/processedData/structural/freesurfe
 
 General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
+## Output for this project
+1. Parental education
+
+2. Family income
+
+3. Parental education & family income
+
 ## Scripts breakdown
 Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
