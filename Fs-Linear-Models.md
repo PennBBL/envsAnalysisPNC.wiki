@@ -41,6 +41,11 @@ From the mri_glmfit command --> contrast subdirectory of the output directory:
   * maxvox.dat -- voxel with the maximum statistic (text)
   * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
 
+From the mri_surfcluster command:
+These files are converted to ASCII via the mir_convert command.
+  * cluster.sum.p05fdr.txt
+  * cluster.sum.p01fdr.txt
+
 ***
 
 2. FS_GLM_designMatrix.R
@@ -50,3 +55,12 @@ From the mri_glmfit command --> contrast subdirectory of the output directory:
   * contrast#.mat -- ASCII text file with the contrast matrix (test hypotheses)
   * design_colnames.txt -- column names for contrast files (for clarification)
   * X.mat -- design matrix
+
+***
+
+3. FS_screeenshots.sh
+* Screenshots for model results can be taken automatically using this script. Creates a pngs folder in directory of model output of png files.
+* Call this script: <path to script> <directory of model output> lowerthresh,upperthresh contrast#
+* Output: 
+  * $hemi.n$n.$meas.$model.$template.lateral_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
+  * $hemi.n$n.$meas.$model.$template.medial_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
