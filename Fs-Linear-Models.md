@@ -7,12 +7,25 @@ Subjects directory: /data/joy/BBL/studies/pnc/processedData/structural/freesurfe
 
 General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
-## Output for this project
+## Map output for this project
 1. Parental education
+
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/pngs
+
+     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMedu/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/pngs
 
 2. Family income
 
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMses/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_envSES.fsaverage5/pngs
+
+     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMses/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_envSES.fsaverage5/pngs
+
 3. Parental education & family income
+
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu_ses/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fsaverage5/pngs
+
+     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMedu_ses/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fsaverage5/pngs
+
 
 ## Scripts breakdown
 Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
