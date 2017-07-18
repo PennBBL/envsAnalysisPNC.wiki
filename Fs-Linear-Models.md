@@ -31,6 +31,7 @@ General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 
 1. FS_GLM_EnvsPncAnalysis.sh
+
 This is the script used to make the linear models. The first time the script runs it will submit two commands to the grid (one for each hemisphere) that register and concatenate the subject files into a 4D surface file freesurfer can read. If it needs to do this then you need to wait for those jobs to finish running on the grid before you can rerun the script to perform analyses.
 If the concatenated files exist for the sample size you have, then the script will run the linear models, perform FDR correction for each contrast, write some cluster files, and write out ascii format files of the cluster files.
 * Input:
