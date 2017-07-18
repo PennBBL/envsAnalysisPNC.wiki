@@ -1,7 +1,7 @@
 # FS Linear Models for PNC ENVs Analysis
 
 ## Overview of directory structure 
-WD: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis
+Working directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis
 
 Subjects directory: /data/joy/BBL/studies/pnc/processedData/structural/freesurfer53
 
