@@ -55,25 +55,25 @@ From the mri_glmfit command --> output directory:
   * yhat.mgh -- copy of design file 
   * yhat.asc -- ASCII form of yhat.mgh
 
-Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
 
-From the mri_glmfit command --> contrast subdirectory of the output directory:
-  * C.dat -- original contrast matrix (text)
-  * cnr.mgh -- contrast-to-noise ratio (surface overlay)
-  * F.mgh -- F ratio of contrast  (surface overlay)
-  * gamma.mgh -- contrast effect size (surface overlay)
-  * gammavar.mgh --contrast variance (surface overlay)
-  * maxvox.dat -- voxel with the maximum statistic (text)
-  * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
+* From the mri_glmfit command --> contrast subdirectory of the output directory:
+    * C.dat -- original contrast matrix (text)
+    * cnr.mgh -- contrast-to-noise ratio (surface overlay)
+    * F.mgh -- F ratio of contrast  (surface overlay)
+    * gamma.mgh -- contrast effect size (surface overlay)
+    * gammavar.mgh --contrast variance (surface overlay)
+    * maxvox.dat -- voxel with the maximum statistic (text)
+    * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
 
-Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
 
-From the mri_surfcluster command:
-These files are converted to ASCII via the mir_convert command.
-  * cluster.sum.p05fdr.txt
-  * cluster.sum.p01fdr.txt
+* From the mri_surfcluster command:
+    These files are converted to ASCII via the mir_convert command.
+    * cluster.sum.p05fdr.txt
+    * cluster.sum.p01fdr.txt
 
-Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
 
 ***
 
@@ -86,7 +86,8 @@ Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMe
   * contrast#.mat -- ASCII text file with the contrast matrix (test hypotheses)
   * design_colnames.txt -- column names for contrast files (for clarification)
   * X.mat -- design matrix
-Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/designs/n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
+    
+    Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/designs/n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
 
 ***
 
