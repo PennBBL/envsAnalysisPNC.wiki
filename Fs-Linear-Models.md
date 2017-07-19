@@ -27,7 +27,7 @@ General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
      Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMedu_ses/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fsaverage5/pngs
 
 
-For the purposes of this project, all images were set to express all areas where the variable in question was significantly associated with cortical surface area (with p<0.001 & for of 0.05).
+For the purposes of this project, all images were set to express all areas where the variable in question was significantly associated with cortical surface area (with p<0.001 & fdr of 0.05).
 
 ## Scripts breakdown
 Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
