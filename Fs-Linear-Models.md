@@ -84,7 +84,8 @@ These files are converted to ASCII via the mir_convert command.
 3. FS_screeenshots.sh
 
     Screenshots for model results can be taken automatically using this script. Creates a pngs folder in directory of model output of png files.
-* Call this script: <path to script> <directory of model output> lowerthresh,upperthresh contrast#
+* Call this script: /path/to/script /directory/of/model/output lowerthresh,upperthresh contrast#
+  * Choosing a threshold: if threshold is set to 4, then vertices with p<.0001 will have color (=-log10(pvalue))
 * Output: 
   * $hemi.n$n.$meas.$model.$template.lateral_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
   * $hemi.n$n.$meas.$model.$template.medial_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
