@@ -105,3 +105,5 @@ From the mri_glmfit command --> output directory:
 Group analysis wiki: https://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial/GroupAnalysis
 
 Group analysis tutorial: http://www.freesurfer.net/pub/docs/BostonMay2014/freesurfer.groupanalysis.pdf
+
+Visualization: https://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial/Visualization
