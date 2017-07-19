@@ -92,4 +92,5 @@ These files are converted to ASCII via the mir_convert command.
 
 ### Useful FreeSurfer Resources
 Group analysis wiki: https://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial/GroupAnalysis
+
 Group analysis tutorial: http://www.freesurfer.net/pub/docs/BostonMay2014/freesurfer.groupanalysis.pdf
