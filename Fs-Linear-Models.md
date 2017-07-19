@@ -54,6 +54,7 @@ From the mri_glmfit command --> output directory:
   * X.mat -- design matrix (MATLAB format)
   * yhat.mgh -- copy of design file 
   * yhat.asc -- ASCII form of yhat.mgh
+
 Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
 
 From the mri_glmfit command --> contrast subdirectory of the output directory:
@@ -64,13 +65,15 @@ From the mri_glmfit command --> contrast subdirectory of the output directory:
   * gammavar.mgh --contrast variance (surface overlay)
   * maxvox.dat -- voxel with the maximum statistic (text)
   * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
-Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+
+Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
 
 From the mri_surfcluster command:
 These files are converted to ASCII via the mir_convert command.
   * cluster.sum.p05fdr.txt
   * cluster.sum.p01fdr.txt
-Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+
+Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
 
 ***
 
