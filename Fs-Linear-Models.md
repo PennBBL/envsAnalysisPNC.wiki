@@ -88,3 +88,8 @@ These files are converted to ASCII via the mir_convert command.
 * Output: 
   * $hemi.n$n.$meas.$model.$template.lateral_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
   * $hemi.n$n.$meas.$model.$template.medial_contrast#_logp$lowerthresh-$upperthresh_cluster.sig.p05fdr.png
+
+
+### Useful FreeSurfer Resources
+Group analysis wiki: https://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial/GroupAnalysis
+Group analysis tutorial: http://www.freesurfer.net/pub/docs/BostonMay2014/freesurfer.groupanalysis.pdf
