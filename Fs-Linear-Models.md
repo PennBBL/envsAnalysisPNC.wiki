@@ -10,21 +10,21 @@ General scripts: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
 ## Map output for this project
 1. Parental education
 
-     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/pngs
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh_glm/pedu_area/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fwhm20.fsaverage5/pngs
 
-     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMedu/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/pngs
+     Right hemisphere: 
 
 2. Family income
 
-     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMses/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_envSES.fsaverage5/pngs
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh_glm/ses_area/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_envSES.fwhm20.fsaverage5/pngs
 
-     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMses/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_envSES.fsaverage5/pngs
+     Right hemisphere: 
 
 3. Parental education & family income
 
-     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu_ses/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fsaverage5/pngs
+     Left hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh_glm/pedu_ses_area/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fwhm20.fsaverage5/pngs
 
-     Right hemisphere: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/rh/rhGLMedu_ses/rh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu_envSES.fsaverage5/pngs
+     Right hemisphere: 
 
 
 For the purposes of this project, all images were set to express all areas where the variable in question was significantly associated with cortical surface area (with p<0.001 & fdr of 0.05).
