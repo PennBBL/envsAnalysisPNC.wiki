@@ -39,7 +39,7 @@ Directory: /data/joy/BBL/projects/envsMeduAnalysis/envsAnalysisPNC
     This is the script used to make the linear models. The first time the script runs it will submit two commands to the grid (one for each hemisphere) that register and concatenate the subject files into a 4D surface file freesurfer can read. If it needs to do this then you need to wait for those jobs to finish running on the grid before you can rerun the script to perform analyses.
 If the concatenated files exist for the sample size you have, then the script will run the linear models, perform FDR correction for each contrast, write some cluster files, and write out ascii format files of the cluster files.
 * Input:
-  * demographics: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/subjectLists/n1375_demos_20170717.csv
+  * demographics: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/subjectLists/n1205_fsGLM_demos.csv
 * Outputs:
 From the mri_glmfit command --> output directory:
   * beta.mgh -- all parameter estimates (surface overlay)
@@ -57,7 +57,7 @@ From the mri_glmfit command --> output directory:
   * yhat.mgh -- copy of design file 
   * yhat.asc -- ASCII form of yhat.mgh
 
-    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh.glm/ses_area/lh.n1205.area.age_ageSqrd_sex_race_averageManualRating_envSES.fwhm20.fsaverage5
 
 * From the mri_glmfit command --> contrast subdirectory of the output directory:
     * C.dat -- original contrast matrix (text)
@@ -68,14 +68,14 @@ From the mri_glmfit command --> output directory:
     * maxvox.dat -- voxel with the maximum statistic (text)
     * sig.mgh -- significance, -log10(pvalue), uncorrected (surface overlay)
 
-    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh.glm/ses_area/lh.n1205.area.age_ageSqrd_sex_race_averageManualRating_envSES.fwhm20.fsaverage5/contrast1
 
 * From the mri_surfcluster command:
     These files are converted to ASCII via the mir_convert command.
     * cluster.sum.p05fdr.txt
     * cluster.sum.p01fdr.txt
 
-    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/lh.n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5/contrast1
+    Example directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh.glm/ses_area/lh.n1205.area.age_ageSqrd_sex_race_averageManualRating_envSES.fwhm20.fsaverage5/contrast1
 
 ***
 
@@ -89,7 +89,7 @@ From the mri_glmfit command --> output directory:
   * design_colnames.txt -- column names for contrast files (for clarification)
   * X.mat -- design matrix
     
-    Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh/lhGLMedu/designs/n1375.area.age_ageSqrd_sex_race_averageManualRating_pedu.fsaverage5
+    Ex directory: /data/joy/BBL/projects/envsMeduAnalysis/fs_analysis/lh.glm/ses_area/lh.n1205.area.age_ageSqrd_sex_race_averageManualRating_envSES.fwhm20.fsaverage5
 
 ***
 
